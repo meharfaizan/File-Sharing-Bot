@@ -31,7 +31,7 @@ FORCE_SUB_CHANNEL_IDS = {
     "channel20": "joblessreincarnationenglishdub1",
     "channel37": "FireflyWedding_1",
   #  "channel8": "SkeletonKnightinAnotherWorldDual",
-    "channel9": "myisekailifeDub",
+ #   "channel9": "myisekailifeDub",
 }
 # Add a handler for the /start command
 @Bot.on_message(filters.command('start') & filters.private & subscribed)
