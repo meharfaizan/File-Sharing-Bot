@@ -17,9 +17,9 @@ from database.database import add_user, del_user, full_userbase, present_user
 # Define the channel IDs
 FORCE_SUB_CHANNEL_IDS = {
     "channel": "Animedualaudiozippercartoonist",
-   # "channel2": "cryptoairdrophubtg",
+    "channel2": "drstone_english_dub",
 #    "channe42": "farminglifeinanotherworlddub",
- #   "channel3": "trustedbuyorsell",
+    "channel3": "AniSubbedx",
     "channel4": "anidbs",
    # "channel5": "lordofmysteries_01",
     "channel7": "oshinokoenglishdubbed",
@@ -30,8 +30,8 @@ FORCE_SUB_CHANNEL_IDS = {
     "channel22": "theelusivesamuraidubx",
     "channel20": "joblessreincarnationenglishdub1",
     "channel37": "FireflyWedding_1",
-  #  "channel8": "SkeletonKnightinAnotherWorldDual",
- #   "channel9": "myisekailifeDub",
+    "channel8": "ousamarankingdub480p",
+    "channel9": "ChillininAnotherWorld2024dub",
 }
 # Add a handler for the /start command
 @Bot.on_message(filters.command('start') & filters.private & subscribed)
@@ -44,7 +44,7 @@ async def start_command(client: Client, message: Message):
                 return
         except UserNotParticipant:
             await message.reply_text(
-                text="Thanks for Joining ☺️ \n @animedualaudiozippercartoonist but You are not Subscribed to these Channels \n @reincarnatedasaslimeenglishdubb \n @oshinokoenglishdubbed \n @myisekailifeDub \n @theelusivesamuraidubx \n @fullmetalpanicdub  \n @Animedualaudiozippercartoonist \n @anidbs \n @joblessreincarnationenglishdub1 \n @FireflyWedding_1",
+                text="Thanks for Joining ☺️ \n @animedualaudiozippercartoonist but You are not Subscribed to these Channels \n @AniSubbedx \n @ousamarankingdub480p \n @ChillininAnotherWorld2024dub \n @drstone_english_dub @reincarnatedasaslimeenglishdubb \n @oshinokoenglishdubbed \n @myisekailifeDub \n @theelusivesamuraidubx \n @fullmetalpanicdub  \n @Animedualaudiozippercartoonist \n @anidbs \n @joblessreincarnationenglishdub1 \n @FireflyWedding_1",
                 reply_markup=InlineKeyboardMarkup(
                     [[
                         InlineKeyboardButton("Update Channel", url=f"t.me/{sub_channel_id}")
